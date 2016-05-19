@@ -1,4 +1,4 @@
-# Delete old workspace
+`# Delete old workspace
 rm -r ${workspace}
 
 # Copy settings to workspace
@@ -34,4 +34,4 @@ done
 # Start maven build
 echo "Start maven build"
 cd /path/to/maven
-mvn verify
+mvn verify`
